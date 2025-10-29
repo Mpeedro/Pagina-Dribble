@@ -1,0 +1,193 @@
+body {
+    margin: 0;   
+    font-family: "Poppins", sans-serif;
+}
+
+.hero-mother {
+    height: 100dvh;
+    width: 100%;
+    background-image: linear-gradient(to top, rgba(0, 0, 0, .7), rgba(0, 0, 0, 0.4)),
+                      url(imgs/Fundo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.header-hero {
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: hsl(128,26%,28%);
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 4px;
+    height: 10dvh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-hero img {
+    width: clamp(80px, 10vw, 200px);
+    height: auto; 
+}
+
+.nav-hero {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.nav-hero ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-hero ul li a {
+    color: hsl(84,100%,99%);
+    font-size: 2dvh;
+    text-decoration: none;
+}
+
+#s1{
+    text-align: center;
+    margin-top: 100px;
+    padding: 20px;
+}
+
+#s1 h1{
+    color: hsl(60,14%,99%);
+    font-size: clamp(30px, 6vw, 80px);
+}
+
+#s1 button{
+    width: 50%;
+    max-width: 250px;
+    height: 45px;
+    border-radius: 4px;
+    background-color: hsl(123,47%,38%);
+    border-color: transparent;
+    font-size: clamp(16px, 2vw, 20px);
+    color: hsl(60,14%,99%);
+    cursor: pointer;
+}
+
+/* Segunda section */ 
+#s2{
+    background-color: hsl(129,39%,94%);
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 20px;               
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.s2-img img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.div-s3{
+    text-align: center;
+    max-width: 500px;
+}
+
+.div-s3 h2{
+    color:hsl(123,47%,38%);
+    font-weight: bold;
+    font-size: clamp(24px, 4vw, 30px);
+}
+.div-s3 p{
+    font-size: clamp(16px, 2.5vw, 20px);
+}
+
+/* 3 section */ 
+#s3{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.card {
+  display: flex;
+  flex-wrap: wrap;              
+  justify-content: center; 
+  gap: 20px;                    
+}
+
+.cards {
+  background-color: hsl(129,39%,94%);         
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;  
+  width: 200px;
+}
+
+.cards img {
+  display: block;  
+  width: 100%;    
+  height: auto;     
+}
+
+.cards p {
+    background-color:hsl(129,39%,94%);
+    color:hsl(123,47%,38%);
+    font-size: 18px;
+    padding: 10px 0;
+}
+
+#s3 h2 {
+    font-weight: bold;
+    color:hsl(123,47%,38%);
+    font-size: clamp(30px, 5vw, 50px);
+}
+
+/* Media Queries para Responsividade */
+@media (max-width: 768px) {
+    .header-hero {
+        flex-direction: column;
+        height: auto;
+    }
+    .nav-hero {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    .nav-hero ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #s2 {
+        flex-direction: column;
+    }
+    .div-s3, .s2-img img {
+        max-width: 90%;
+    }
+    .cards {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    #s1 button {
+        width: 70%;
+    }
+    .cards {
+        width: 100%;
+    }
+    .nav-hero ul {
+        gap: 10px;
+    }
+    #s1 h1 {
+        font-size: clamp(24px, 8vw, 40px);
+    }
+}
